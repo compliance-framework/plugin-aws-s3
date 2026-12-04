@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.5](https://github.com/compliance-framework/plugin-aws-s3/compare/v0.1.4...v0.1.5) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#46](https://github.com/compliance-framework/plugin-aws-s3/issues/46)) ([e2510c3](https://github.com/compliance-framework/plugin-aws-s3/commit/e2510c307604950df77c23c6289f75006bcbaff7))
+
 ## [0.1.4](https://github.com/compliance-framework/plugin-aws-s3/compare/v0.1.3...v0.1.4) (2026-12-02)
 
 
