@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.1.5](https://github.com/compliance-framework/plugin-aws-s3/compare/v0.1.4...v0.1.5) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#46](https://github.com/compliance-framework/plugin-aws-s3/issues/46)) ([e2510c3](https://github.com/compliance-framework/plugin-aws-s3/commit/e2510c307604950df77c23c6289f75006bcbaff7))
+* **deps:** update aws-sdk-go-v2 monorepo ([#49](https://github.com/compliance-framework/plugin-aws-s3/issues/49)) ([e5fe179](https://github.com/compliance-framework/plugin-aws-s3/commit/e5fe179cc0acb4160049ade63ec048eedc929792))
+* **deps:** update aws-sdk-go-v2 monorepo ([#51](https://github.com/compliance-framework/plugin-aws-s3/issues/51)) ([d1b2eca](https://github.com/compliance-framework/plugin-aws-s3/commit/d1b2eca7bbcd84684f1115806e63ebfa61ae838a))
+* **deps:** update aws-sdk-go-v2 monorepo ([#54](https://github.com/compliance-framework/plugin-aws-s3/issues/54)) ([46ab938](https://github.com/compliance-framework/plugin-aws-s3/commit/46ab938e7ef82fb1c91bca8dce6873d000e13db2))
+* **deps:** update aws-sdk-go-v2 monorepo ([#56](https://github.com/compliance-framework/plugin-aws-s3/issues/56)) ([7d9fbf2](https://github.com/compliance-framework/plugin-aws-s3/commit/7d9fbf27deea69c3bc0c8d0ee6d9fd2bfceb0608))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.26 ([#53](https://github.com/compliance-framework/plugin-aws-s3/issues/53)) ([7fae223](https://github.com/compliance-framework/plugin-aws-s3/commit/7fae223de9b62febb4f9c47ffb8d456948796c8d))
+* **deps:** update module github.com/aws/smithy-go to v1.28.13 ([#47](https://github.com/compliance-framework/plugin-aws-s3/issues/47)) ([82b2cf4](https://github.com/compliance-framework/plugin-aws-s3/commit/82b2cf410cad1fa42d217aef0579b6686517b157))
+* **deps:** update security fixes (gomod) [security] ([#52](https://github.com/compliance-framework/plugin-aws-s3/issues/52)) ([93db09b](https://github.com/compliance-framework/plugin-aws-s3/commit/93db09b7eb45b2af49add910e55682eea9c3cce9))
+
 ## [0.1.4](https://github.com/compliance-framework/plugin-aws-s3/compare/v0.1.3...v0.1.4) (2026-12-02)
 
 
